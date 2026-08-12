@@ -1,3 +1,5 @@
+
+
 # Raspberry Pi Transmission Daemon Setup
 
 Shows how to setup Transmission Client on headless Raspberry Pi installation and external usb hard drive or usb flash drive.
@@ -335,7 +337,7 @@ There is **incomplete directory** this used to store all the torrents queue and 
 We will enable and set the directory.
 
 ```bash
-"incomplete-dir": "/media/data/torrent/inprogress",
+"incomplete-dir": "/media/storage/torrent/inprogress",
 "incomplete-dir-enabled": true,
 ```
 
